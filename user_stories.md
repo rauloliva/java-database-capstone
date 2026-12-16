@@ -1,3 +1,5 @@
+## Admin User Stories
+
 # User Story 1: Admin Login
 
 **Title:**
@@ -75,6 +77,8 @@ As an admin, I want to run a stored procedure in MySQL CLI to get the number of 
 - Clarify whether cancelled appointments should be excluded from the count or displayed in a separate column.
 - Ensure the admin database user has EXECUTE privileges on the stored procedure.
 
+## Patient User Stories
+
 # User Story 1: View List of Doctors (Guest Access)
 
 **Title:**
@@ -150,6 +154,8 @@ As a patient, I want to log in and book an hour-long appointment with a doctor, 
 **Notes:**
 - Handle concurrency edge cases so two patients cannot book the exact same 1-hour slot simultaneously.
 - Enforce a strict 60-minute duration per appointment slot.
+
+## Doctor User Stories
 
 # User Story 1: Doctor Login
 
